@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+:root{
+    --primary-accent: #FF914D;
+    --text: #8b8b8b;
+    --secondary: #F2F2F2;
+    --base: #ffffff;
+    --inter: "Inter";
+    --robot: "Roboto";
+    --dark: #000
+}
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+main{
+    width: 100%;
+    height: 100vh;
+    /* background: var(--base); */
+}
+.bold-text{
+    font-weight: 900;
+}
+.primary{
+    color: var(--primary-accent);
+}
+.inter{
+    font-family: var(--inter);
+    font-weight: 500;
+}
+p{
+    color: var(--text);
+    font-size: 1.3rem;
+}
+.input-field input:focus{
+    border-bottom: 1px solid var(--primary-accent) !important;
+    box-shadow: 0 1px 0 0 var(--primary-accent) !important;
+}
+.input-field .prefix.active, label.active{
+    color: var(--primary-accent) !important;
+}
+span.red-text.text-darken-4::after{
+    background-color: var(--primary-accent);
+    border: none;
+}
+.password-box{
+    position: relative;
+    margin-top: 40px !important;
+}
+.password-box #toggle-password{
+    position: absolute;
+    right: 10px;
+    cursor: pointer;
+}
+button{
+    padding: 1rem 2rem;
+    font-weight: 500;
+    background: var(--dark);
+    color: var(--secondary);
+    width: 100%;
+    transition: all .4s;
+    outline: none;
+    border: none;
+    box-shadow: 6px 6px 0px var(--primary-accent);
+}
+button:hover{
+    transform: translateX(6px) translateY(6px);
+    box-shadow: none;
+}
+
+/* Splash Screen */
+.intro{
+    position: fixed;
+    z-index: 1;
+    left: 0%;
+    top: 0%;
+    width: 100%;
+    height: 100vh;
+    background: var(--base);
+    transition: 1s;
+}
+.logo-header{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--primary-accent);
+}
+.logo{
+    position: relative;
+    display: inline-block;
+    bottom: -20px;
+    opacity: 0;
+}
+.logo img{
+    max-width: 250px;
+}
+.logo.active{
+    top: 0px;
+    opacity: 1;
+    transition: ease-in-out 0.5s;
+}
+.logo.fade{
+    top: 150px;
+    opacity: 0;
+    transition: ease-in-out 0.5s;
+}
